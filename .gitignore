@@ -1,0 +1,35 @@
+# Environment variables / secrets
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Vector databases (ChromaDB) و بکاپ‌ها
+chroma_db/
+chroma_db_backup/
+
+# فایل‌های آپلود شده و داده‌ها
+uploaded_documents/
+documents.json
+
+# فایل‌های PDF (کتاب‌ها و نمونه‌ها)
+*.pdf
+
+# لاگ‌ها و فایل‌های موقت
+*.log
+.DS_Store
+Thumbs.db
